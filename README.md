@@ -53,15 +53,15 @@ Here are the current views, and an example of how they look like.
 
 An JSON array of all emojis as objects with the following keys:
 
-* `characters` - **String**. The Unicode characters that make up the emoji.
-* `name` - **String**. The name of the emoji, or `en_tts_description` if no
+- `characters` - **String**. The Unicode characters that make up the emoji.
+- `name` - **String**. The name of the emoji, or `en_tts_description` if no
   name was found.
-* `category_name` - **String**. The name of the category the emoji resides in.
-* `subcategory_name` - **String | `null`**. The name of the subcategory the
+- `category_name` - **String**. The name of the category the emoji resides in.
+- `subcategory_name` - **String | `null`**. The name of the subcategory the
   emoji resides in.
-* `en_keywords` - **Array<String>**. List of English keywords for the emoji.
-* `en_tts_description` - **String**. The English TTS description of the emoji.
-* `qualification` - **String**. Either "fully-qualified", "unqualified", or
+- `en_keywords` - **Array<String>**. List of English keywords for the emoji.
+- `en_tts_description` - **String**. The English TTS description of the emoji.
+- `qualification` - **String**. Either "fully-qualified", "unqualified", or
   undetermined.
 
 ##### Sample
@@ -73,12 +73,7 @@ An JSON array of all emojis as objects with the following keys:
     "name": "face with tears of joy",
     "category_name": "Smileys & People",
     "subcategory_name": "face-positive",
-    "en_keywords": [
-      "face",
-      "joy",
-      "laugh",
-      "tear"
-    ],
+    "en_keywords": ["face", "joy", "laugh", "tear"],
     "en_tts_description": "face with tears of joy",
     "qualification": "fully-qualified"
   },
@@ -87,12 +82,7 @@ An JSON array of all emojis as objects with the following keys:
     "name": "grinning face with big eyes",
     "category_name": "Smileys & People",
     "subcategory_name": "face-positive",
-    "en_keywords": [
-      "face",
-      "mouth",
-      "open",
-      "smile"
-    ],
+    "en_keywords": ["face", "mouth", "open", "smile"],
     "en_tts_description": "grinning face with big eyes",
     "qualification": "fully-qualified"
   }
@@ -106,12 +96,12 @@ pipes (`|`) in the last column.
 
 Columns are, in order:
 
-* `characters` - The Unicode characters that make up the emoji.
-* `category_name` - The name of the category the emoji resides in.
-* `subcategory_name` - The name of the subcategory the emoji resides in. Can be
+- `characters` - The Unicode characters that make up the emoji.
+- `category_name` - The name of the category the emoji resides in.
+- `subcategory_name` - The name of the subcategory the emoji resides in. Can be
   empty.
-* `name` - The name of the emoji, or TTS description if no name was found.
-* `en_keywords` - List of English keywords for the emoji, joined with pipes
+- `name` - The name of the emoji, or TTS description if no name was found.
+- `en_keywords` - List of English keywords for the emoji, joined with pipes
   (`|`).
 
 ##### Sample
@@ -228,7 +218,7 @@ Raw data of all emojis used to generate all other data files. Basic structure is
                 "lang1": ["keyword1", "keyword2"],
                 "lang2": ["keyword1", "keyword2"]
               },
-              "tts_descriptions": {"lang1": "TTS description"},
+              "tts_descriptions": { "lang1": "TTS description" },
               "qualification": "fully-qualified"
             }
           ]
@@ -257,7 +247,7 @@ See `LICENSE` file for the full license text for the code in this repository. A
 copy of the [Unicode license][unicode-license] is also included in
 `unicode-license.txt` for dealing with the distribution of the generated data.
 
-Code in this repo is Copyright © 2019 Magnus Bergmark.
+Code in this repo is Copyright © 2019-2026 Magnus Bergmark.
 
 [cldr]: http://cldr.unicode.org/
 [unicode-license]: http://www.unicode.org/copyright.html
