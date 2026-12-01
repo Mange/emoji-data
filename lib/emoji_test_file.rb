@@ -72,5 +72,5 @@ class EmojiTestFile
     (?<characters>[^\s]+)\s+  # "💋 "
     (?<version>[^\s]+)\s+     # "E0.6 "
     (?<name>.*)$              # "kiss mark"
-  /x.freeze
+  /x
 end

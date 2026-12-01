@@ -18,7 +18,7 @@ warn " Done!"
 $stderr.print "Loading annotations"
 Dir[
   "cldr/common/annotations/*.xml",
-  "cldr/common/annotationsDerived/*.xml",
+  "cldr/common/annotationsDerived/*.xml"
 ].each do |filename|
   compiler.add_annotation_file(
     filename
